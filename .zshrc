@@ -83,7 +83,7 @@ alias p='pnpm'
 alias timestamp='date +"%Y%m%d%H%M%S"'
 alias pb='pbcopy'
 alias sesh='~/dev/create-tmux-sesh.sh'
-alias cockpit='~/dev/tmux-cockpit.sh'
+alias cockpit='~/dev/rex-cockpit.sh'
 
 # ------------------
 # Git Aliases
